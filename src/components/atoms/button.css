@@ -1,0 +1,44 @@
+.btn{
+    border: none; 
+    cursor: pointer;
+    border-radius: var(--radius-md);
+    font-weight: 600;
+    transition: background .12s ease, transform 0.08s ease;
+}
+
+.btn-primary{
+    background: var(--color-primary);
+    color: white;
+}
+.btn-primary:hover {
+    background: var(--color-primary-600);
+    transform:scale(1.01);
+}
+.btn-secondary {
+    background: transparent; 
+    color: var(--color-text);
+    border:1px solid #e6eefc;
+}
+.btn-destructive{
+    background: var(--color-danger);
+    color:white;
+}
+.btn-light{
+    /* css lekhna paryo */
+}
+.btn-sm{
+    font-size: var(--font-size-sm);
+    padding: 6px 10px;
+}
+.btn-md{
+    font-size: var(--font-size-md);
+    padding: 10px 16px;
+}
+.btn-lg{
+    font-size: var(--font-size-lg);
+    padding: 14px 20px;
+}
+.btn-disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}

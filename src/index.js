@@ -15,3 +15,11 @@ root.render(
 // to log results (for example: reportWebVitals(console.log))
 // or send to an analytics endpoint. Learn more: https://bit.ly/CRA-vitals
 reportWebVitals();
+
+
+// Tokens -> Css variables
+// Atoms -> Basic React components (Button, Input)
+// Molecules -> Compoenent groupings (SearchBar, FormFields)
+// Organisms -> Larger UI components (Noavbar, Footer)
+// Patterns -> Reusable flows(Login form, checkout form)
+// Templates -> Page-level layout components 
